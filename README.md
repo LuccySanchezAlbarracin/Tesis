@@ -115,9 +115,7 @@ OR "Index Terms":"hardware verification" OR "Index Terms":"circuit verification"
     Abstract:("network security") OR Abstract:("intrusion detection") OR
     Abstract:("performance evaluation") OR Abstract:("benchmarking") )
   ```
-
-- **Filtrado aplicado:**
-
+  
 - **Filtrado aplicado:**
   - Publicaciones entre 2010 y 2025.
   - Artículos de revistas y revisadas por pares.
