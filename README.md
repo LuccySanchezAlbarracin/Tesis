@@ -72,45 +72,49 @@ OR "Index Terms":"hardware verification" OR "Index Terms":"circuit verification"
  `
 
 - **Cadena de búsqueda ACM:**
-  `( Title:("formal verification") OR Title:("formal method") OR Title:("formal methods") OR
-  Title:("software verification") OR Title:("program verification") OR
-  Title:("program correctness") OR Title:("formal proof") OR Title:("verified software") )
+  ```
+  ( Title:("formal verification") OR Title:("formal method") OR Title:("formal methods") OR
+    Title:("software verification") OR Title:("program verification") OR
+    Title:("program correctness") OR Title:("formal proof") OR Title:("verified software") )
 
-AND
+  AND
 
-( Abstract:("model checking") OR Abstract:("bounded model checking") OR
-  Abstract:("theorem proving") OR Abstract:("automated theorem proving") OR Abstract:("interactive theorem proving") OR
-  Abstract:("abstract interpretation") OR
-  Abstract:("deductive verification") OR
-  Abstract:("symbolic execution") OR
-  Abstract:("runtime verification") OR Abstract:("runtime monitoring") OR
-  Abstract:("SMT solver") OR Abstract:("SAT solver") OR Abstract:("SAT-based") OR Abstract:("SMT-based") OR
-  Abstract:("Hoare logic") OR Abstract:("Hoare triple") OR
-  Abstract:("temporal logic") OR Abstract:("LTL") OR Abstract:("CTL") OR
-  Abstract:("refinement calculus") OR
-  Abstract:("separation logic") OR
-  Abstract:("property-based verification") OR Abstract:("invariant checking") OR
-  Abstract:("contract-based verification") OR Abstract:("assume-guarantee") )
+  ( Abstract:("model checking") OR Abstract:("bounded model checking") OR
+    Abstract:("theorem proving") OR Abstract:("automated theorem proving") OR Abstract:("interactive theorem proving") OR
+    Abstract:("abstract interpretation") OR
+    Abstract:("deductive verification") OR
+    Abstract:("symbolic execution") OR
+    Abstract:("runtime verification") OR Abstract:("runtime monitoring") OR
+    Abstract:("SMT solver") OR Abstract:("SAT solver") OR Abstract:("SAT-based") OR Abstract:("SMT-based") OR
+    Abstract:("Hoare logic") OR Abstract:("Hoare triple") OR
+    Abstract:("temporal logic") OR Abstract:("LTL") OR Abstract:("CTL") OR
+    Abstract:("refinement calculus") OR
+    Abstract:("separation logic") OR
+    Abstract:("property-based verification") OR Abstract:("invariant checking") OR
+    Abstract:("contract-based verification") OR Abstract:("assume-guarantee") )
 
-AND NOT
+  AND NOT
 
-( Abstract:("hardware verification") OR Abstract:("circuit verification") OR
-  Abstract:("VLSI") OR Abstract:("FPGA") OR Abstract:("RTL verification") OR
-  Abstract:("machine learning") OR Abstract:("deep learning") OR Abstract:("neural network") OR
-  Abstract:("reinforcement learning") OR
-  Abstract:("biological system") OR Abstract:("systems biology") OR Abstract:("biochemical") OR
-  Abstract:("medical image") OR Abstract:("clinical") OR
-  Abstract:("cryptographic protocol") OR Abstract:("network protocol") OR
-  Abstract:("quantum circuit") OR Abstract:("quantum computing") OR
-  Abstract:("database verification") OR
-  Abstract:("robot") OR Abstract:("autonomous vehicle") OR
-  Abstract:("transactional memory") OR Abstract:("concurrency control") OR
-  Abstract:("database transaction") OR Abstract:("distributed system") OR
-  Abstract:("operating system") OR Abstract:("file system") OR
-  Abstract:("compiler optimization") OR Abstract:("garbage collection") OR
-  Abstract:("memory management") OR Abstract:("cache") OR
-  Abstract:("network security") OR Abstract:("intrusion detection") OR
-  Abstract:("performance evaluation") OR Abstract:("benchmarking") )`
+  ( Abstract:("hardware verification") OR Abstract:("circuit verification") OR
+    Abstract:("VLSI") OR Abstract:("FPGA") OR Abstract:("RTL verification") OR
+    Abstract:("machine learning") OR Abstract:("deep learning") OR Abstract:("neural network") OR
+    Abstract:("reinforcement learning") OR
+    Abstract:("biological system") OR Abstract:("systems biology") OR Abstract:("biochemical") OR
+    Abstract:("medical image") OR Abstract:("clinical") OR
+    Abstract:("cryptographic protocol") OR Abstract:("network protocol") OR
+    Abstract:("quantum circuit") OR Abstract:("quantum computing") OR
+    Abstract:("database verification") OR
+    Abstract:("robot") OR Abstract:("autonomous vehicle") OR
+    Abstract:("transactional memory") OR Abstract:("concurrency control") OR
+    Abstract:("database transaction") OR Abstract:("distributed system") OR
+    Abstract:("operating system") OR Abstract:("file system") OR
+    Abstract:("compiler optimization") OR Abstract:("garbage collection") OR
+    Abstract:("memory management") OR Abstract:("cache") OR
+    Abstract:("network security") OR Abstract:("intrusion detection") OR
+    Abstract:("performance evaluation") OR Abstract:("benchmarking") )
+  ```
+
+- **Filtrado aplicado:**
 
 - **Filtrado aplicado:**
   - Publicaciones entre 2010 y 2025.
