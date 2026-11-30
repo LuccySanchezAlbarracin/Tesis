@@ -13,7 +13,8 @@ Repositorio de soporte para una revisión sistemática de literatura (protocolo 
 
 - **Origen:** búsquedas en Scopus, IEEE Xplore y ACM Digital Library.
 - **Cadena de búsqueda Scopus:**
-  `TITLE (
+ ```
+  TITLE (
   "formal verification" OR "formal method" OR "formal methods" OR
   "software verification" OR "program verification" OR
   "program correctness" OR "formal proof" OR "verified software"
@@ -57,9 +58,10 @@ AND PUBYEAR < 2026
 AND ( LIMIT-TO ( SUBJAREA, "COMP" ) )
 AND ( LIMIT-TO ( DOCTYPE,"ar" ))
 AND ( LIMIT-TO ( LANGUAGE, "English" ) )
- `
+   ```
 - **Cadena de búsqueda IEEE:**
-  `(("Document Title":"formal verification" OR "Document Title":"formal method" OR "Document Title":"formal methods" OR "Document Title":"software verification" OR "Document Title":"program verification" OR "Document Title":"program correctness" OR "Document Title":"formal proof" OR "Document Title":"verified software"
+ ```
+(("Document Title":"formal verification" OR "Document Title":"formal method" OR "Document Title":"formal methods" OR "Document Title":"software verification" OR "Document Title":"program verification" OR "Document Title":"program correctness" OR "Document Title":"formal proof" OR "Document Title":"verified software"
 ) 
 AND (
 "Abstract":"model checking" OR "Abstract":"bounded model checking" OR "Abstract":"theorem proving" OR "Abstract":"automated theorem proving" OR "Abstract":"interactive theorem proving" OR 
@@ -69,7 +71,7 @@ AND (
 )
  AND NOT ("Abstract":"hardware verification" OR "Abstract":"circuit verification" OR "Abstract":"VLSI" OR "Abstract":"FPGA" OR "Abstract":"RTL verification" OR "Abstract":"machine learning" OR "Abstract":"deep learning" OR "Abstract":"neural network" OR "Abstract":"reinforcement learning" OR "Abstract":"biological system" OR "Abstract":"systems biology" OR "Abstract":"biochemical" OR "Abstract":"medical image" OR "Abstract":"clinical" OR "Abstract":"cryptographic protocol" OR "Abstract":"network protocol" OR "Abstract":"quantum circuit" OR "Abstract":"quantum computing" OR "Abstract":"database verification" OR "Abstract":"robot" OR "Abstract":"autonomous vehicle" OR "Abstract":"transactional memory" OR "Abstract":"concurrency control" OR "Abstract":"database transaction" OR "Abstract":"distributed system" OR "Abstract":"operating system" OR "Abstract":"file system" OR "Abstract":"compiler optimization" OR "Abstract":"garbage collection" OR "Abstract":"memory management" OR "Abstract":"cache" OR "Abstract":"network security" OR "Abstract":"intrusion detection" OR "Abstract":"performance evaluation" OR "Abstract":"benchmarking" 
 OR "Index Terms":"hardware verification" OR "Index Terms":"circuit verification" OR "Index Terms":"VLSI" OR "Index Terms":"FPGA" OR "Index Terms":"RTL verification" OR "Index Terms":"machine learning" OR "Index Terms":"deep learning" OR "Index Terms":"neural network" OR "Index Terms":"reinforcement learning" OR "Index Terms":"biological system" OR "Index Terms":"systems biology" OR "Index Terms":"biochemical" OR "Index Terms":"medical image" OR "Index Terms":"clinical" OR "Index Terms":"cryptographic protocol" OR "Index Terms":"network protocol" OR "Index Terms":"quantum circuit" OR "Index Terms":"quantum computing" OR "Index Terms":"database verification" OR "Index Terms":"robot" OR "Index Terms":"autonomous vehicle" OR "Index Terms":"transactional memory" OR "Index Terms":"concurrency control" OR "Index Terms":"database transaction" OR "Index Terms":"distributed system" OR "Index Terms":"operating system" OR "Index Terms":"file system" OR "Index Terms":"compiler optimization" OR "Index Terms":"garbage collection" OR "Index Terms":"memory management" OR "Index Terms":"cache" OR "Index Terms":"network security" OR "Index Terms":"intrusion detection" OR "Index Terms":"performance evaluation" OR "Index Terms":"benchmarking"))
- `
+ ```
 
 - **Cadena de búsqueda ACM:**
   ```
