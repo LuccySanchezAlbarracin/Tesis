@@ -11,141 +11,33 @@ Repositorio de soporte para una revisión sistemática de literatura (protocolo 
 
 ## Documentos
 
-- **Origen:** búsquedas en Scopus, IEEE Xplore y ACM Digital Library.
-### Navegación de cadenas de búsqueda
-| Página | Base de datos |
-|:---:|---|
-| [01](#01-scopus) | Scopus |
-| [02](#02-ieee-xplore) | IEEE Xplore |
-| [03](#03-acm-digital-library) | ACM Digital Library |
+Las cadenas de búsqueda se estructuraron mediante un visor interactivo que permite consultar individualmente las estrategias aplicadas en las tres bases de datos científicas utilizadas en la revisión sistemática de literatura.
 
----
+### Visor de cadenas de búsqueda
 
-### 01. Scopus
+<div align="center">
 
-**Cadena de búsqueda:**
+[![Consultar cadenas de búsqueda](https://img.shields.io/badge/Consultar-Cadenas_de_búsqueda-2457C5?style=for-the-badge)](URL_DE_TU_GITHUB_PAGES)
 
-```sql
-TITLE (
-  "formal verification" OR "formal method" OR "formal methods" OR
-  "software verification" OR "program verification" OR
-  "program correctness" OR "formal proof" OR "verified software"
-)
-AND TITLE-ABS-KEY (
-  "model checking" OR "bounded model checking" OR
-  "theorem proving" OR "automated theorem proving" OR "interactive theorem proving" OR
-  "abstract interpretation" OR
-  "deductive verification" OR
-  "symbolic execution" OR
-  "runtime verification" OR "runtime monitoring" OR
-  "SMT solver" OR "SAT solver" OR "SAT-based" OR "SMT-based" OR
-  "Hoare logic" OR "Hoare triple" OR
-  "temporal logic" OR "LTL" OR "CTL" OR
-  "refinement calculus" OR
-  "separation logic" OR
-  "property-based verification" OR "invariant checking" OR
-  "contract-based verification" OR "assume-guarantee"
-)
-AND NOT TITLE-ABS-KEY (
-  "hardware verification" OR "circuit verification" OR
-  "VLSI" OR "FPGA" OR "RTL verification" OR
-  "machine learning" OR "deep learning" OR "neural network" OR
-  "reinforcement learning" OR
-  "biological system" OR "systems biology" OR "biochemical" OR
-  "medical image" OR "clinical" OR
-  "cryptographic protocol" OR "network protocol" OR
-  "quantum circuit" OR "quantum computing" OR
-  "database verification" OR
-  "robot" OR "autonomous vehicle" OR
-  "transactional memory" OR "concurrency control" OR
-  "database transaction" OR "distributed system" OR
-  "operating system" OR "file system" OR
-  "compiler optimization" OR "garbage collection" OR
-  "memory management" OR "cache" OR
-  "network security" OR "intrusion detection" OR
-  "performance evaluation" OR "benchmarking"
-)
-AND PUBYEAR > 2009
-AND PUBYEAR < 2026
-AND ( LIMIT-TO ( SUBJAREA, "COMP" ) )
-AND ( LIMIT-TO ( DOCTYPE,"ar" ))
-AND ( LIMIT-TO ( LANGUAGE, "English" ) )
-```
+**Scopus | IEEE Xplore | ACM Digital Library**
 
-[⬆ Volver a navegación](#navegación-de-cadenas-de-búsqueda)
+</div>
 
----
+El visor permite:
+- Navegar entre las cadenas de búsqueda mediante paginación.
+- Consultar individualmente la estrategia aplicada en cada base de datos.
+- Copiar las cadenas para su reutilización.
 
-### 02. IEEE Xplore
+### Filtrado aplicado
 
-**Cadena de búsqueda:**
+- Publicaciones entre 2010 y 2025.
+- Artículos de revistas y revisados por pares.
+- Relación directa con técnicas de verificación formal, herramientas de verificación o barreras de adopción.
+- Se excluyeron trabajos centrados exclusivamente en generación de casos de prueba, publicaciones no revisadas por pares, duplicados y versiones preliminares cuando existe una versión final.
 
-```text
-(("Document Title":"formal verification" OR "Document Title":"formal method" OR "Document Title":"formal methods" OR "Document Title":"software verification" OR "Document Title":"program verification" OR "Document Title":"program correctness" OR "Document Title":"formal proof" OR "Document Title":"verified software"
-) 
-AND (
-"Abstract":"model checking" OR "Abstract":"bounded model checking" OR "Abstract":"theorem proving" OR "Abstract":"automated theorem proving" OR "Abstract":"interactive theorem proving" OR 
-"Abstract":"abstract interpretation" OR "Abstract":"deductive verification" OR "Abstract":"symbolic execution" OR "Abstract":"runtime verification" OR "Abstract":"runtime monitoring" OR 
-"Abstract":"SMT solver" OR "Abstract":"SAT solver" OR "Abstract":"SAT-based" OR "Abstract":"SMT-based" OR "Abstract":"Hoare logic" OR "Abstract":"Hoare triple" OR "Abstract":"temporal logic" OR "Abstract":"LTL" OR "Abstract":"CTL" OR "Abstract":"refinement calculus" OR 
-"Abstract":"separation logic" OR "Abstract":"property-based verification" OR "Abstract":"invariant checking" OR "Abstract":"contract-based verification" OR "Abstract":"assume-guarantee" OR "Index Terms":"model checking" OR "Index Terms":"bounded model checking" OR "Index Terms":"theorem proving" OR "Index Terms":"automated theorem proving" OR "Index Terms":"interactive theorem proving" OR "Index Terms":"abstract interpretation" OR "Index Terms":"deductive verification" OR "Index Terms":"symbolic execution" OR "Index Terms":"runtime verification" OR "Index Terms":"runtime monitoring" OR "Index Terms":"SMT solver" OR "Index Terms":"SAT solver" OR "Index Terms":"SAT-based" OR "Index Terms":"SMT-based" OR "Index Terms":"Hoare logic" OR "Index Terms":"Hoare triple" OR "Index Terms":"temporal logic" OR "Index Terms":"LTL" OR "Index Terms":"CTL" OR "Index Terms":"refinement calculus" OR "Index Terms":"separation logic" OR "Index Terms":"property-based verification" OR "Index Terms":"invariant checking" OR "Index Terms":"contract-based verification" OR "Index Terms":"assume-guarantee"
-)
- AND NOT ("Abstract":"hardware verification" OR "Abstract":"circuit verification" OR "Abstract":"VLSI" OR "Abstract":"FPGA" OR "Abstract":"RTL verification" OR "Abstract":"machine learning" OR "Abstract":"deep learning" OR "Abstract":"neural network" OR "Abstract":"reinforcement learning" OR "Abstract":"biological system" OR "Abstract":"systems biology" OR "Abstract":"biochemical" OR "Abstract":"medical image" OR "Abstract":"clinical" OR "Abstract":"cryptographic protocol" OR "Abstract":"network protocol" OR "Abstract":"quantum circuit" OR "Abstract":"quantum computing" OR "Abstract":"database verification" OR "Abstract":"robot" OR "Abstract":"autonomous vehicle" OR "Abstract":"transactional memory" OR "Abstract":"concurrency control" OR "Abstract":"database transaction" OR "Abstract":"distributed system" OR "Abstract":"operating system" OR "Abstract":"file system" OR "Abstract":"compiler optimization" OR "Abstract":"garbage collection" OR "Abstract":"memory management" OR "Abstract":"cache" OR "Abstract":"network security" OR "Abstract":"intrusion detection" OR "Abstract":"performance evaluation" OR "Abstract":"benchmarking" 
-OR "Index Terms":"hardware verification" OR "Index Terms":"circuit verification" OR "Index Terms":"VLSI" OR "Index Terms":"FPGA" OR "Index Terms":"RTL verification" OR "Index Terms":"machine learning" OR "Index Terms":"deep learning" OR "Index Terms":"neural network" OR "Index Terms":"reinforcement learning" OR "Index Terms":"biological system" OR "Index Terms":"systems biology" OR "Index Terms":"biochemical" OR "Index Terms":"medical image" OR "Index Terms":"clinical" OR "Index Terms":"cryptographic protocol" OR "Index Terms":"network protocol" OR "Index Terms":"quantum circuit" OR "Index Terms":"quantum computing" OR "Index Terms":"database verification" OR "Index Terms":"robot" OR "Index Terms":"autonomous vehicle" OR "Index Terms":"transactional memory" OR "Index Terms":"concurrency control" OR "Index Terms":"database transaction" OR "Index Terms":"distributed system" OR "Index Terms":"operating system" OR "Index Terms":"file system" OR "Index Terms":"compiler optimization" OR "Index Terms":"garbage collection" OR "Index Terms":"memory management" OR "Index Terms":"cache" OR "Index Terms":"network security" OR "Index Terms":"intrusion detection" OR "Index Terms":"performance evaluation" OR "Index Terms":"benchmarking"))
-```
+**Formato:** ----
 
-[⬆ Volver a navegación](#navegación-de-cadenas-de-búsqueda)
-
----
-
-### 03. ACM Digital Library
-
-**Cadena de búsqueda:**
-
-```text
-( Title:("formal verification") OR Title:("formal method") OR Title:("formal methods") OR
-    Title:("software verification") OR Title:("program verification") OR
-    Title:("program correctness") OR Title:("formal proof") OR Title:("verified software") )
-
-  AND
-
-  ( Abstract:("model checking") OR Abstract:("bounded model checking") OR
-    Abstract:("theorem proving") OR Abstract:("automated theorem proving") OR Abstract:("interactive theorem proving") OR
-    Abstract:("abstract interpretation") OR
-    Abstract:("deductive verification") OR
-    Abstract:("symbolic execution") OR
-    Abstract:("runtime verification") OR Abstract:("runtime monitoring") OR
-    Abstract:("SMT solver") OR Abstract:("SAT solver") OR Abstract:("SAT-based") OR Abstract:("SMT-based") OR
-    Abstract:("Hoare logic") OR Abstract:("Hoare triple") OR
-    Abstract:("temporal logic") OR Abstract:("LTL") OR Abstract:("CTL") OR
-    Abstract:("refinement calculus") OR
-    Abstract:("separation logic") OR
-    Abstract:("property-based verification") OR Abstract:("invariant checking") OR
-    Abstract:("contract-based verification") OR Abstract:("assume-guarantee") )
-
-  AND NOT
-
-  ( Abstract:("hardware verification") OR Abstract:("circuit verification") OR
-    Abstract:("VLSI") OR Abstract:("FPGA") OR Abstract:("RTL verification") OR
-    Abstract:("machine learning") OR Abstract:("deep learning") OR Abstract:("neural network") OR
-    Abstract:("reinforcement learning") OR
-    Abstract:("biological system") OR Abstract:("systems biology") OR Abstract:("biochemical") OR
-    Abstract:("medical image") OR Abstract:("clinical") OR
-    Abstract:("cryptographic protocol") OR Abstract:("network protocol") OR
-    Abstract:("quantum circuit") OR Abstract:("quantum computing") OR
-    Abstract:("database verification") OR
-    Abstract:("robot") OR Abstract:("autonomous vehicle") OR
-    Abstract:("transactional memory") OR Abstract:("concurrency control") OR
-    Abstract:("database transaction") OR Abstract:("distributed system") OR
-    Abstract:("operating system") OR Abstract:("file system") OR
-    Abstract:("compiler optimization") OR Abstract:("garbage collection") OR
-    Abstract:("memory management") OR Abstract:("cache") OR
-    Abstract:("network security") OR Abstract:("intrusion detection") OR
-    Abstract:("performance evaluation") OR Abstract:("benchmarking") )
-```
-
-[⬆ Volver a navegación](#navegación-de-cadenas-de-búsqueda)
-
----
+**Cantidad:** ---
 
 ### Filtrado aplicado
 
