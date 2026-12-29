@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cadenas de búsqueda de la revisión sistemática de literatura del proyecto FCI-027.">
+  <title>Cadenas de búsqueda | FCI-027</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <main class="contenedor">
+    <header class="encabezado">
+      <p class="etiqueta">PROYECTO DE INVESTIGACIÓN FCI-027</p>
+      <h1>Cadenas de búsqueda</h1>
+      <p class="descripcion">
+        Estrategias de búsqueda utilizadas en Scopus, IEEE Xplore y ACM Digital Library.
+      </p>
+    </header>
+
+    <nav class="pestanas" aria-label="Seleccionar base de datos">
+      <button class="pestana activa" data-page="0" aria-current="page">01 · Scopus</button>
+      <button class="pestana" data-page="1">02 · IEEE Xplore</button>
+      <button class="pestana" data-page="2">03 · ACM Digital Library</button>
+    </nav>
+
+    <section class="panel" aria-live="polite">
+      <div class="panel-cabecera">
+        <div>
+          <p class="contador" id="contador">PÁGINA 1 DE 3</p>
+          <h2 id="titulo">Scopus</h2>
+        </div>
+        <span class="tipo">Cadena de búsqueda</span>
+      </div>
+
+      <p class="instruccion" id="instruccion">
+        Consulta utilizada en la base de datos Scopus.
+      </p>
+
+      <div class="codigo-contenedor">
+        <button class="copiar" id="copiar" type="button">Copiar cadena</button>
+        <pre><code id="cadena"></code></pre>
+      </div>
+
+      <div class="navegacion">
+        <button id="anterior" class="boton-secundario" type="button" disabled>← Anterior</button>
+        <div class="puntos" id="puntos" aria-label="Página actual">
+          <button class="punto seleccionado" data-page="0" aria-label="Ir a Scopus"></button>
+          <button class="punto" data-page="1" aria-label="Ir a IEEE Xplore"></button>
+          <button class="punto" data-page="2" aria-label="Ir a ACM Digital Library"></button>
+        </div>
+        <button id="siguiente" class="boton-principal" type="button">Siguiente →</button>
+      </div>
+    </section>
+
+    <footer>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Repositorio del proyecto</a>
+      <span>·</span>
+      <span>Universidad de Guayaquil</span>
+    </footer>
+  </main>
+  <script src="js/paginacion.js"></script>
+</body>
+</html>
