@@ -17,7 +17,7 @@ Las cadenas de búsqueda se estructuraron mediante un visor interactivo que perm
 
 <div align="center">
 
-[![Consultar cadenas de búsqueda](https://img.shields.io/badge/Consultar-Cadenas_de_búsqueda-2457C5?style=for-the-badge)]https://luccysanchezalbarracin.github.io/Tesis/
+[![Consultar cadenas de búsqueda](https://img.shields.io/badge/Consultar-Cadenas_de_búsqueda-2457C5?style=for-the-badge)](https://luccysanchezalbarracin.github.io/Tesis/)
 
 **Scopus | IEEE Xplore | ACM Digital Library**
 
@@ -27,6 +27,17 @@ El visor permite:
 - Navegar entre las cadenas de búsqueda mediante paginación.
 - Consultar individualmente la estrategia aplicada en cada base de datos.
 - Copiar las cadenas para su reutilización.
+
+### Filtrado aplicado
+
+- Publicaciones entre 2010 y 2025.
+- Artículos de revistas y revisados por pares.
+- Relación directa con técnicas de verificación formal, herramientas de verificación o barreras de adopción.
+- Se excluyeron trabajos centrados exclusivamente en generación de casos de prueba, publicaciones no revisadas por pares, duplicados y versiones preliminares cuando existe una versión final.
+
+**Formato:** ----
+
+**Cantidad:** ---
 
 ### Filtrado aplicado
 
