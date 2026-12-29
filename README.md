@@ -12,9 +12,21 @@ Repositorio de soporte para una revisión sistemática de literatura (protocolo 
 ## Documentos
 
 - **Origen:** búsquedas en Scopus, IEEE Xplore y ACM Digital Library.
-- **Cadena de búsqueda Scopus:**
- ```
-  TITLE (
+### Navegación de cadenas de búsqueda
+| Página | Base de datos |
+|:---:|---|
+| [01](#01-scopus) | Scopus |
+| [02](#02-ieee-xplore) | IEEE Xplore |
+| [03](#03-acm-digital-library) | ACM Digital Library |
+
+---
+
+### 01. Scopus
+
+**Cadena de búsqueda:**
+
+```sql
+TITLE (
   "formal verification" OR "formal method" OR "formal methods" OR
   "software verification" OR "program verification" OR
   "program correctness" OR "formal proof" OR "verified software"
@@ -58,9 +70,17 @@ AND PUBYEAR < 2026
 AND ( LIMIT-TO ( SUBJAREA, "COMP" ) )
 AND ( LIMIT-TO ( DOCTYPE,"ar" ))
 AND ( LIMIT-TO ( LANGUAGE, "English" ) )
-   ```
-- **Cadena de búsqueda IEEE:**
- ```
+```
+
+[⬆ Volver a navegación](#navegación-de-cadenas-de-búsqueda)
+
+---
+
+### 02. IEEE Xplore
+
+**Cadena de búsqueda:**
+
+```text
 (("Document Title":"formal verification" OR "Document Title":"formal method" OR "Document Title":"formal methods" OR "Document Title":"software verification" OR "Document Title":"program verification" OR "Document Title":"program correctness" OR "Document Title":"formal proof" OR "Document Title":"verified software"
 ) 
 AND (
@@ -73,9 +93,16 @@ AND (
 OR "Index Terms":"hardware verification" OR "Index Terms":"circuit verification" OR "Index Terms":"VLSI" OR "Index Terms":"FPGA" OR "Index Terms":"RTL verification" OR "Index Terms":"machine learning" OR "Index Terms":"deep learning" OR "Index Terms":"neural network" OR "Index Terms":"reinforcement learning" OR "Index Terms":"biological system" OR "Index Terms":"systems biology" OR "Index Terms":"biochemical" OR "Index Terms":"medical image" OR "Index Terms":"clinical" OR "Index Terms":"cryptographic protocol" OR "Index Terms":"network protocol" OR "Index Terms":"quantum circuit" OR "Index Terms":"quantum computing" OR "Index Terms":"database verification" OR "Index Terms":"robot" OR "Index Terms":"autonomous vehicle" OR "Index Terms":"transactional memory" OR "Index Terms":"concurrency control" OR "Index Terms":"database transaction" OR "Index Terms":"distributed system" OR "Index Terms":"operating system" OR "Index Terms":"file system" OR "Index Terms":"compiler optimization" OR "Index Terms":"garbage collection" OR "Index Terms":"memory management" OR "Index Terms":"cache" OR "Index Terms":"network security" OR "Index Terms":"intrusion detection" OR "Index Terms":"performance evaluation" OR "Index Terms":"benchmarking"))
 ```
 
-- **Cadena de búsqueda ACM:**
-  ```
-  ( Title:("formal verification") OR Title:("formal method") OR Title:("formal methods") OR
+[⬆ Volver a navegación](#navegación-de-cadenas-de-búsqueda)
+
+---
+
+### 03. ACM Digital Library
+
+**Cadena de búsqueda:**
+
+```text
+( Title:("formal verification") OR Title:("formal method") OR Title:("formal methods") OR
     Title:("software verification") OR Title:("program verification") OR
     Title:("program correctness") OR Title:("formal proof") OR Title:("verified software") )
 
@@ -114,8 +141,22 @@ OR "Index Terms":"hardware verification" OR "Index Terms":"circuit verification"
     Abstract:("memory management") OR Abstract:("cache") OR
     Abstract:("network security") OR Abstract:("intrusion detection") OR
     Abstract:("performance evaluation") OR Abstract:("benchmarking") )
-  ```
-  
+```
+
+[⬆ Volver a navegación](#navegación-de-cadenas-de-búsqueda)
+
+---
+
+### Filtrado aplicado
+
+- Publicaciones entre 2010 y 2025.
+- Artículos de revistas y revisados por pares.
+- Relación directa con técnicas de verificación formal, herramientas de verificación o barreras de adopción.
+- Se excluyeron trabajos centrados exclusivamente en generación de casos de prueba, publicaciones no revisadas por pares, duplicados y versiones preliminares cuando existe una versión final.
+
+**Formato:** ----
+
+**Cantidad:** ---
 - **Filtrado aplicado:**
   - Publicaciones entre 2010 y 2025.
   - Artículos de revistas y revisadas por pares.
