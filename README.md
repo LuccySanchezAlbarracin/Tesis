@@ -17,50 +17,14 @@ Las cadenas de búsqueda se estructuraron mediante un visor interactivo que perm
 
 [<kbd> 01 · Scopus </kbd>](cadenas/scopus.md) [<kbd> 02 · IEEE Xplore </kbd>](cadenas/ieee.md) [<kbd> 03 · ACM Digital Library </kbd>](cadenas/acm.md)
 
-El visor permite:
-- Navegar entre las cadenas de búsqueda mediante paginación.
-- Consultar individualmente la estrategia aplicada en cada base de datos.
-- Copiar las cadenas para su reutilización.
+Seleccione una de las bases de datos para poder navegar entre las cadenas de búsqueda mediante paginación, consultar individualmente la estrategia aplicada en cada base de datos y copiar las cadenas para su reutilización.
 
 ### Filtrado aplicado
 
 - Publicaciones entre 2010 y 2025.
-- Artículos de revistas y revisados por pares.
+- Artículos de revistas.
 - Relación directa con técnicas de verificación formal, herramientas de verificación o barreras de adopción.
 - Se excluyeron trabajos centrados exclusivamente en generación de casos de prueba, publicaciones no revisadas por pares, duplicados y versiones preliminares cuando existe una versión final.
-
-**Formato:** ----
-
-**Cantidad:** ---
-
-### Filtrado aplicado
-
-- Publicaciones entre 2010 y 2025.
-- Artículos de revistas y revisados por pares.
-- Relación directa con técnicas de verificación formal, herramientas de verificación o barreras de adopción.
-- Se excluyeron trabajos centrados exclusivamente en generación de casos de prueba, publicaciones no revisadas por pares, duplicados y versiones preliminares cuando existe una versión final.
-
-**Formato:** ----
-
-**Cantidad:** ---
-
-### Filtrado aplicado
-
-- Publicaciones entre 2010 y 2025.
-- Artículos de revistas y revisados por pares.
-- Relación directa con técnicas de verificación formal, herramientas de verificación o barreras de adopción.
-- Se excluyeron trabajos centrados exclusivamente en generación de casos de prueba, publicaciones no revisadas por pares, duplicados y versiones preliminares cuando existe una versión final.
-
-**Formato:** ----
-
-**Cantidad:** ---
-- **Filtrado aplicado:**
-  - Publicaciones entre 2010 y 2025.
-  - Artículos de revistas y revisadas por pares.
-  - Relación directa con técnicas de verificación formal, herramientas de verificación o barreras de adopción.
-  - Se excluyeron trabajos centrados exclusivamente en generación de casos de prueba, publicaciones no revisadas por pares, duplicados y versiones preliminares cuando existe una versión final.
-- **Formato:** ----
-- **Cantidad:** ---
 
 ## Algoritmos
 
