@@ -13,14 +13,9 @@ Repositorio de soporte para una revisión sistemática de literatura (protocolo 
 
 Las cadenas de búsqueda se estructuraron mediante un visor interactivo que permite consultar individualmente las estrategias aplicadas en las tres bases de datos científicas utilizadas en la revisión sistemática de literatura.
 
-### Visor de cadenas de búsqueda
+## Cadenas de búsqueda
 
-<div align="center">
-[![Consultar cadenas de búsqueda](https://img.shields.io/badge/Consultar-Cadenas_de_búsqueda-2457C5?style=for-the-badge)](https://luccysanchezalbarracin.github.io/Tesis/)
-  
-**Scopus | IEEE Xplore | ACM Digital Library**
-
-</div>
+[<kbd> 01 · Scopus </kbd>](cadenas/scopus.md) [<kbd> 02 · IEEE Xplore </kbd>](cadenas/ieee.md) [<kbd> 03 · ACM Digital Library </kbd>](cadenas/acm.md)
 
 El visor permite:
 - Navegar entre las cadenas de búsqueda mediante paginación.
