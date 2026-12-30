@@ -16,8 +16,9 @@ Las cadenas de búsqueda se estructuraron mediante un visor interactivo que perm
 ### Visor de cadenas de búsqueda
 
 <div align="center">
-
-[![Consultar cadenas de búsqueda](https://img.shields.io/badge/Consultar-Cadenas_de_búsqueda-2457C5?style=for-the-badge)](https://luccysanchezalbarracin.github.io/Tesis/)
+<a href="https://luccysanchezalbarracin.github.io/Tesis/" target="_blank" rel="noopener noreferrer">
+  [![Consultar cadenas de búsqueda](https://img.shields.io/badge/Consultar-Cadenas_de_búsqueda-2457C5?style=for-the-badge)]
+</a>
 
 **Scopus | IEEE Xplore | ACM Digital Library**
 
